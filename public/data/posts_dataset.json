@@ -1,0 +1,2408 @@
+[
+  {
+    "content": "Can a non-AI startup survive in current times?",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "how many domain names do you have?",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Hiring a short form video editor, please DM if interested",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Does anyone know if you can import 3D models into ToonBoom Harmony Advanced version? I'm getting mixed responses online",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I've always been curious about open source projects, but I still don't understand many things. I understand that making it open source could have greater visibility and generate trust in people, but isn't it free work? Honestly, I'm not sure. #OpenSource",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "user experience",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "AI Merge Suggestions: Not here to take your job, just your merge conflicts.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Just finished setting up my development environment for a new project. Excited to get started!",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Here’s a sneak peek at my Rust toolbox who can guess what I’m building just from these dependencies?",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "i need a thumbnail artist",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "I quit my 9-5 job 5 months ago to start my own Saas. If it makes $1k MRR, I'll never go back",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "The official @code podcast just launched! Join the team and hear from developers, product managers, and community contributors to stay informed and in the loop on where coding is headed.",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Get a sneak peek into the open-source MCP community registry; a publish once, consume anywhere project for Model Context Protocol servers being developed by the MCP steering committee.",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "TODAY on the .NET Data Community Standup - We learn about jOOQ with Lukas Eder.",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Here are 7 things I always set up on new .NET projects: Central package management, Code quality (static analysis), Code style (.editorconfig), Build configuration, Containerization, CI/CD, Tests. After this, I'll introduce some orchestration support for easier local",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "YARP vs Nginx results: Default Nginx vs YARP: YARP wins (36k vs 10k RPS). Tuned Nginx: Nginx wins (46k vs 36k RPS). Takeaway: tune your config; pick Nginx for max throughput and YARP for .NET integration.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Is building a Chrome extension a good first product idea?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "X is insane you can get basically nothing for months... and then a couple posts change everything thanks guys!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Vibe coding is good but forget how actually programming languages work.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "This week’s goals: run 80K+, film & post an intro video, (finally) share some design projects here, and build a visual system to track goals for the rest of the year.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The biggest possible flex is being successful at home and at work. Doing just one is not that impressive.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Sunday Stream: Making a Thumbnail right now, but I may be late due to waiting for a family call!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "There’s a new generation of devs who’ve never used Stack Overflow",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Any designers, who has worked on marketplace. Dm me.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "See stooopid talk",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Bruno Fernandes on his missed penalty I was upset As a penalty taker you have your own routines your own things that you do It upset me because the referee didnt apologise That is what triggered me in that moment but thats not the excuse for missing the penalty",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "canadian devs are actually cracked",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Love you all absolutely beautiful ppl",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "need a new AVI and header just realized lmfao",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Chcesz ocenić wiarygodność kontrahenta Nasza wyszukiwarka ksiąg wieczystych może Ci w tym pomóc",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Day 46 LeetCode 1493 Longest Subarray of 1s After Deleting One Element Approach Use sliding window to keep at most one zero and the longest valid window size minus one gives the answer leetcode 100DaysOfCode",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Day 27 LeetCode DSA 5 Dsa questions POTD LeetCode DSA Java Coding",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Treating parents like gods is only possible by shravan kumar not me 😔. Parents are humans they too can make huge life shaking mistakes",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Unhandled exceptions shouldn’t leave users guessing. ASPNET Core evolved from custom exception-handling middleware to standardized ProblemDetails responses and, in .NET 8, IExceptionHandler implementations. Focused handlers make error handling testable, maintainable and consistent.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Which Design Patterns Do You Really Need? Not everyone needs to know every pattern. But there are the most important ones; every developer should master them as they grow in seniority to develop better software. Here’s a roadmap:",
+    "score": 5,
+    "label": "high"
+  },
+  {},
+  {
+    "content": "Is building a Chrome extension a good first product idea?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Every word you read is written by a different kind of being.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Any designers, who has worked on marketplace. Dm me.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Treating parents like gods is only possible by shravan kumar not me 😔. Parents are humans they too can make huge life shaking mistakes",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Unhandled exceptions shouldn’t leave users guessing. ASPNET Core evolved from custom exception-handling middleware to standardized ProblemDetails responses and, in .NET 8, IExceptionHandler implementations. Focused handlers make error handling testable, maintainable and consistent.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Which Design Patterns Do You Really Need? Not everyone needs to know every pattern. But there are the most important ones; every developer should master them as they grow in seniority to develop better software. Here’s a roadmap:",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What makes you a great software engineer? We software engineers mostly discuss technical stuff and are hyped about new trends, languages, and frameworks. We call ourselves React or Java Developers, and we become specialists in those areas, trying to become experts. Then, we wait for someone to assign us a task and focus on getting things done—we don't care much about anything else. Yet, the impact we can have on the products we work on is entirely different.",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just launched my new SaaS product! Check it out at [link] #buildinpublic",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Guys i need advice. Tomorrow is my first day of college. A new chapter begins, 1 semester begins tomorrow. What piece of advice would you give me? Really need it",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Grateful to hit 300 followers today! Never thought so many would connect with my coding journey when I first started sharing. Thank you for the support—it truly motivates me to keep learning, building, and sharing every day.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "what's your startup in one line?",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Who can make me some sub badges please someone legit",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "people in ny r just more visually pleasing",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "That soft girl aesthetic, oh Lord, you’ll have my heart",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "I develop an app to import trades from your broker to analyze them, improver your trading strategy and become profitable.",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I'm building a launch pack for startups: you get reach, users/sales, backlinks, SEO pages, placements, lifetime value",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Promote your project!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Just created the auth designs for new SaaS Boostcv - Enhance your CV according to job description (perfect candidate) by using AI ",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Another day, another cup of coffee, another feature added, another step towards launch. Days you cannot run, walk.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "SaaS/Startup founders What are you building currently? Show your amazing product below, join 100+ founders here every week. #indiehackers #buildinpublic",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Hey everyone :) Just found out about this from a dev.to post. Didn't really scope it out but figured I'd check it out. Non toxic X is a good tagline. Will be posting some projects soon. Pretty obsessed with local LLM and Cursor rn. I guess a lot of us are Still love coding",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "GDPR compliance is not just about meeting legal requirements; it's about earning customer loyalty through data protection. #CustomerLoyalty #GDPR ✅",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "From #JQuery to #React, #Redux, Context, Zustand, Signals… all attempts at UI taming become monsters in large projects. The problem isn't the library; it's that the DOM is complex, and JS wasn't designed for massive applications.",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Any of my followers or mutual know of anyone that can make a band logo in the death metal style?",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Who can make banner?",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "I need logo designer",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Great ideas aren’t rare. Great finished products are.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "I did 1100 posts and no one went viral",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Are you working or resting this Sunday?",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Finally — i hit 2K premium followers",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "whats harder as a solo founder??",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "How do you expect to validate that your idea is good without first asking a community? Or conducting a survey first? You can't ask AI to do things like that.",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "When someone asks for help, do not hesitate to ask questions. That's the essence of helping others.",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Introducing GdprApi-Open — the open-source API built to make GDPR compliance simple, secure, and scalable! #buildinpublic #opensource",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Wondering what's new in Angular 20+? Grab a coffee and listen to the expert!",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "For @danywalls, the best part of the Angular community is 'the possibility of learning and sharing the love to technology with a bunch of amazing people.' We couldn't agree more!",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "You asked for it and now you got it! This Friday join Mark and Alex from the Angular team for some live fun.",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Angular 20.1 brings another cool new feature for you to use to debug your Angular applications: the Signal Graph.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Basically I created this as an environment free of the toxicity of typical social media where people are already shut down for saying something, sharing a project",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Por ahora sólo funciona en Chrome y Edge... Lo bueno es que el select funciona bien con el resto de navegadores, sólo que no se verá la personalización. #devtips",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "¡Biblioteca de JavaScript para subir archivos a tu web! Se llama Uppy, es modular y de código abierto. #javascript #webdev #opensource",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's the best way to get started with React in 2025?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just finished my first solo project! Check out my portfolio: [link]",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Anyone else think 'serverless' is just a new buzzword for 'someone else's server'?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Building a simple to-do app with Python and Flask. Any good tutorials out there?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I'm looking for a co-founder for a B2B SaaS in the marketing space. Must be proficient in Node.js.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Found a new VS Code extension that makes debugging JavaScript so much easier. It's called 'JS Debug Pro'. Highly recommend!",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just launched my side project, a micro-SaaS for managing social media posts. It's called 'PostPilot'. Any feedback would be great!",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Struggling with CSS Flexbox. Can anyone explain the difference between `align-items` and `align-content` in a simple way?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "So proud to announce that my open-source project, 'DataStream', has reached 10k stars on GitHub! Thanks to the amazing community!",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "The new .NET 9 preview is out with significant performance improvements for ASP.NET Core applications. Here's a link to the release notes: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What are your favorite tools for managing a solo project? I'm using Trello and VS Code, but I feel like I'm missing something.",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just got an email from a customer saying they love my product. Makes all the hard work worth it!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Back at the desk for another day of coding. Wish me luck!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Just another Monday morning. Coffee, code, repeat.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Thinking about making a YouTube channel about my indie hacking journey. Would you watch it?",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "I'm having a hard time staying motivated. Any tips?",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Got a job offer today! So excited for this new chapter.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "What's the best way to get my first 100 users for free?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just read a great article on building a full-stack app with Next.js and Supabase. Highly recommended reading.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "I'm thinking of building a tool that helps developers track their side projects. What features would you want?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Has anyone had success with cold emailing for their SaaS product?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Excited to be speaking at the 'Web Dev Conference' next month about modern CSS techniques.",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Anyone know of a good design system for Vue.js?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Seeking a freelance frontend developer for a 3-month contract. React experience required. DM for details.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "My new blog post is live! '10 Mistakes I Made Launching My First Product'. Hope it helps someone avoid them!",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Feeling the impostor syndrome today. Anyone else?",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Just shipped a new feature! The dashboard now includes a real-time analytics chart. #buildinpublic",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I'm live coding on Twitch right now! Come say hi!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new version of TypeScript, 5.5, introduces 'Isolated Declarations' for improved build performance. Read more here: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Thinking about the future of front-end development. Is AI going to replace us?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I'm looking for a technical co-founder for my AI-powered writing assistant. Equity-only for now.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Just published my 100th blog post. What a journey!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Celebrating my first sale! Feels so surreal.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new 'Angular Material' release brings a complete overhaul of the component library, making it more customizable and accessible.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's a good price point for a micro-SaaS?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Working from a new coffee shop today. The wifi is surprisingly good!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "I'm struggling with a bug in my code. Any suggestions on how to debug a complex issue in Node.js?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "What's the best way to validate an idea before building it?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Our team at 'DevOps Solutions' is hiring a Senior Backend Engineer with expertise in Go. Apply here: [link]",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Just launched a new tutorial on building a serverless API with AWS Lambda and Python. Link in bio!",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "I'm thinking of building a tool to help developers manage their project dependencies. What's the biggest pain point?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The latest Rust release, 1.78, includes new async-await improvements and better error messages.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Just a small win today: fixed a bug that's been bugging me for a week.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new AI-powered code completion in GitHub Copilot is a game changer. It's so much faster and more accurate.",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "What's the best way to get over a creative block?",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Need a React developer for a small project. DM me with your rates.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "I just quit my job to go full-time on my side project. Wish me luck!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new State of Frontend report is out, showing a massive increase in Svelte usage. Check out the full report here: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's the most challenging part of being a solo founder?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Celebrating my first dollar! Feels like a huge milestone.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new WebAssembly features in Chrome 120 allow for direct DOM access, which could be a huge performance boost for web apps.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Anyone else still using jQuery? Or am I the only one?",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "My new blog post is live: 'The Ultimate Guide to Deploying a Next.js App on Vercel'.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Thinking about the future of web development. Are we going back to server-side rendering?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Looking for a mentor who can help me with my indie hacking journey. Any tips on finding one?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just published a new guide on building scalable APIs with GraphQL and Elixir.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's a great tech stack for a new SaaS product?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just another day, another line of code.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Our team at 'Tech Innovators' is hiring for a variety of roles, including a full-stack engineer and a QA specialist. Check out our careers page: [link]",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "The new Flutter 4.0 release focuses on improved performance for web and desktop applications. #flutter #dart",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's the best way to get feedback on a product idea?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just a friendly reminder: take a break! Burnout is real.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "My new blog post is live: 'The Ultimate Guide to Modern C++ Development'. Hope it helps!",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "I'm looking for a full-stack developer to join my team. Must have experience with MERN stack.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Just hit 100 users! On to the next milestone.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new Ruby on Rails 8.0 preview is out, with a focus on 'hotwire' and performance improvements.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's your morning routine as a developer?",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Our new product, 'CodeCompanion', is a tool for developers to collaborate on code. Check it out!",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I'm thinking of building a tool to help developers learn new technologies. Any ideas?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new PostgreSQL 17 release includes a new feature for logical replication that makes it easier to manage large databases.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's a good way to find my first freelance client?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just a small win: got a pull request merged into an open-source project.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Looking for a UI/UX designer for a new mobile app project. Please share your portfolio.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "The new Go 1.22 release brings major performance improvements for the garbage collector and new features for the language.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's the best way to learn a new programming language?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Celebrating my first sale! Feels so unreal.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "My new blog post is live: 'The Ultimate Guide to Deploying a Next.js App on Vercel'.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Thinking about the future of web development. Are we going back to server-side rendering?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Looking for a mentor who can help me with my indie hacking journey. Any tips on finding one?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just published a new guide on building scalable APIs with GraphQL and Elixir.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's a great tech stack for a new SaaS product?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just another day, another line of code.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Our team at 'Tech Innovators' is hiring for a variety of roles, including a full-stack engineer and a QA specialist. Check out our careers page: [link]",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "The new Flutter 4.0 release focuses on improved performance for web and desktop applications. #flutter #dart",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's the best way to get feedback on a product idea?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just a friendly reminder: take a break! Burnout is real.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "My new blog post is live: 'The Ultimate Guide to Modern C++ Development'. Hope it helps!",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "I'm looking for a full-stack developer to join my team. Must have experience with MERN stack.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Just hit 100 users! On to the next milestone.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new Ruby on Rails 8.0 preview is out, with a focus on 'hotwire' and performance improvements.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's your morning routine as a developer?",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Our new product, 'CodeCompanion', is a tool for developers to collaborate on code. Check it out!",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I'm thinking of building a tool to help developers learn new technologies. Any ideas?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new PostgreSQL 17 release includes a new feature for logical replication that makes it easier to manage large databases.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's a good way to find my first freelance client?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just a small win: got a pull request merged into an open-source project.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Looking for a UI/UX designer for a new mobile app project. Please share your portfolio.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "The new Go 1.22 release brings major performance improvements for the garbage collector and new features for the language.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's the best way to learn a new programming language?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I just released a new open-source library for building beautiful UIs with Tailwind CSS and Alpine.js. Check it out on GitHub: [link]",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just a small celebration: my side project crossed the 1,000 user mark today!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new .NET 9 preview is out with significant performance improvements for ASP.NET Core applications. Here's a link to the release notes: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Building a simple to-do app with Python and Flask. Any good tutorials out there?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Anyone else think 'serverless' is just a new buzzword for 'someone else's server'?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new State of Frontend report is out, showing a massive increase in Svelte usage. Check out the full report here: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Just a friendly reminder: take a break! Burnout is real.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "My new blog post is live: 'The Ultimate Guide to Modern C++ Development'. Hope it helps!",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "I'm looking for a full-stack developer to join my team. Must have experience with MERN stack.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Just hit 100 users! On to the next milestone.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new Ruby on Rails 8.0 preview is out, with a focus on 'hotwire' and performance improvements.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's your morning routine as a developer?",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Our new product, 'CodeCompanion', is a tool for developers to collaborate on code. Check it out!",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I'm thinking of building a tool to help developers learn new technologies. Any ideas?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new PostgreSQL 17 release includes a new feature for logical replication that makes it easier to manage large databases.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's a good way to find my first freelance client?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just a small win: got a pull request merged into an open-source project.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Looking for a UI/UX designer for a new mobile app project. Please share your portfolio.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "The new Go 1.22 release brings major performance improvements for the garbage collector and new features for the language.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's the best way to learn a new programming language?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I just released a new open-source library for building beautiful UIs with Tailwind CSS and Alpine.js. Check it out on GitHub: [link]",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just a small celebration: my side project crossed the 1,000 user mark today!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new .NET 9 preview is out with significant performance improvements for ASP.NET Core applications. Here's a link to the release notes: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Building a simple to-do app with Python and Flask. Any good tutorials out there?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Anyone else think 'serverless' is just a new buzzword for 'someone else's server'?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new State of Frontend report is out, showing a massive increase in Svelte usage. Check out the full report here: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Just a friendly reminder: take a break! Burnout is real.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "My new blog post is live: 'The Ultimate Guide to Modern C++ Development'. Hope it helps!",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "I'm looking for a full-stack developer to join my team. Must have experience with MERN stack.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Just hit 100 users! On to the next milestone.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new Ruby on Rails 8.0 preview is out, with a focus on 'hotwire' and performance improvements.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's your morning routine as a developer?",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Our new product, 'CodeCompanion', is a tool for developers to collaborate on code. Check it out!",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I'm thinking of building a tool to help developers learn new technologies. Any ideas?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new PostgreSQL 17 release includes a new feature for logical replication that makes it easier to manage large databases.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's a good way to find my first freelance client?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just a small win: got a pull request merged into an open-source project.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Looking for a UI/UX designer for a new mobile app project. Please share your portfolio.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "The new Go 1.22 release brings major performance improvements for the garbage collector and new features for the language.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's the best way to learn a new programming language?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I just released a new open-source library for building beautiful UIs with Tailwind CSS and Alpine.js. Check it out on GitHub: [link]",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just a small celebration: my side project crossed the 1,000 user mark today!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new .NET 9 preview is out with significant performance improvements for ASP.NET Core applications. Here's a link to the release notes: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Building a simple to-do app with Python and Flask. Any good tutorials out there?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Anyone else think 'serverless' is just a new buzzword for 'someone else's server'?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new State of Frontend report is out, showing a massive increase in Svelte usage. Check out the full report here: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Just a friendly reminder: take a break! Burnout is real.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "My new blog post is live: 'The Ultimate Guide to Modern C++ Development'. Hope it helps!",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "I'm looking for a full-stack developer to join my team. Must have experience with MERN stack.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Just hit 100 users! On to the next milestone.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new Ruby on Rails 8.0 preview is out, with a focus on 'hotwire' and performance improvements.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's your morning routine as a developer?",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Our new product, 'CodeCompanion', is a tool for developers to collaborate on code. Check it out!",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I'm thinking of building a tool to help developers learn new technologies. Any ideas?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new PostgreSQL 17 release includes a new feature for logical replication that makes it easier to manage large databases.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's a good way to find my first freelance client?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just a small win: got a pull request merged into an open-source project.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Looking for a UI/UX designer for a new mobile app project. Please share your portfolio.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "The new Go 1.22 release brings major performance improvements for the garbage collector and new features for the language.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's the best way to learn a new programming language?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I just released a new open-source library for building beautiful UIs with Tailwind CSS and Alpine.js. Check it out on GitHub: [link]",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just a small celebration: my side project crossed the 1,000 user mark today!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new .NET 9 preview is out with significant performance improvements for ASP.NET Core applications. Here's a link to the release notes: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Building a simple to-do app with Python and Flask. Any good tutorials out there?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Anyone else think 'serverless' is just a new buzzword for 'someone else's server'?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new State of Frontend report is out, showing a massive increase in Svelte usage. Check out the full report here: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Just a friendly reminder: take a break! Burnout is real.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "My new blog post is live: 'The Ultimate Guide to Modern C++ Development'. Hope it helps!",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "I'm looking for a full-stack developer to join my team. Must have experience with MERN stack.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Just hit 100 users! On to the next milestone.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new Ruby on Rails 8.0 preview is out, with a focus on 'hotwire' and performance improvements.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's your morning routine as a developer?",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Our new product, 'CodeCompanion', is a tool for developers to collaborate on code. Check it out!",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I'm thinking of building a tool to help developers learn new technologies. Any ideas?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new PostgreSQL 17 release includes a new feature for logical replication that makes it easier to manage large databases.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's a good way to find my first freelance client?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just a small win: got a pull request merged into an open-source project.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Looking for a UI/UX designer for a new mobile app project. Please share your portfolio.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "The new Go 1.22 release brings major performance improvements for the garbage collector and new features for the language.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's the best way to learn a new programming language?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I just released a new open-source library for building beautiful UIs with Tailwind CSS and Alpine.js. Check it out on GitHub: [link]",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just a small celebration: my side project crossed the 1,000 user mark today!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new .NET 9 preview is out with significant performance improvements for ASP.NET Core applications. Here's a link to the release notes: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Building a simple to-do app with Python and Flask. Any good tutorials out there?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Anyone else think 'serverless' is just a new buzzword for 'someone else's server'?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new State of Frontend report is out, showing a massive increase in Svelte usage. Check out the full report here: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Just a friendly reminder: take a break! Burnout is real.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "My new blog post is live: 'The Ultimate Guide to Modern C++ Development'. Hope it helps!",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "I'm looking for a full-stack developer to join my team. Must have experience with MERN stack.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Just hit 100 users! On to the next milestone.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new Ruby on Rails 8.0 preview is out, with a focus on 'hotwire' and performance improvements.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's your morning routine as a developer?",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Our new product, 'CodeCompanion', is a tool for developers to collaborate on code. Check it out!",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I'm thinking of building a tool to help developers learn new technologies. Any ideas?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new PostgreSQL 17 release includes a new feature for logical replication that makes it easier to manage large databases.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's a good way to find my first freelance client?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just a small win: got a pull request merged into an open-source project.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Looking for a UI/UX designer for a new mobile app project. Please share your portfolio.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "The new Go 1.22 release brings major performance improvements for the garbage collector and new features for the language.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's the best way to learn a new programming language?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I just released a new open-source library for building beautiful UIs with Tailwind CSS and Alpine.js. Check it out on GitHub: [link]",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just a small celebration: my side project crossed the 1,000 user mark today!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new .NET 9 preview is out with significant performance improvements for ASP.NET Core applications. Here's a link to the release notes: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Building a simple to-do app with Python and Flask. Any good tutorials out there?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Anyone else think 'serverless' is just a new buzzword for 'someone else's server'?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new State of Frontend report is out, showing a massive increase in Svelte usage. Check out the full report here: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Just a friendly reminder: take a break! Burnout is real.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "My new blog post is live: 'The Ultimate Guide to Modern C++ Development'. Hope it helps!",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "I'm looking for a full-stack developer to join my team. Must have experience with MERN stack.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Just hit 100 users! On to the next milestone.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new Ruby on Rails 8.0 preview is out, with a focus on 'hotwire' and performance improvements.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's your morning routine as a developer?",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Our new product, 'CodeCompanion', is a tool for developers to collaborate on code. Check it out!",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I'm thinking of building a tool to help developers learn new technologies. Any ideas?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new PostgreSQL 17 release includes a new feature for logical replication that makes it easier to manage large databases.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's a good way to find my first freelance client?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just a small win: got a pull request merged into an open-source project.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Looking for a UI/UX designer for a new mobile app project. Please share your portfolio.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "The new Go 1.22 release brings major performance improvements for the garbage collector and new features for the language.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's the best way to learn a new programming language?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I just released a new open-source library for building beautiful UIs with Tailwind CSS and Alpine.js. Check it out on GitHub: [link]",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just a small celebration: my side project crossed the 1,000 user mark today!",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new .NET 9 preview is out with significant performance improvements for ASP.NET Core applications. Here's a link to the release notes: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Building a simple to-do app with Python and Flask. Any good tutorials out there?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Anyone else think 'serverless' is just a new buzzword for 'someone else's server'?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new State of Frontend report is out, showing a massive increase in Svelte usage. Check out the full report here: [link]",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Just a friendly reminder: take a break! Burnout is real.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "My new blog post is live: 'The Ultimate Guide to Modern C++ Development'. Hope it helps!",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "I'm looking for a full-stack developer to join my team. Must have experience with MERN stack.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Just hit 100 users! On to the next milestone.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "The new Ruby on Rails 8.0 preview is out, with a focus on 'hotwire' and performance improvements.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's your morning routine as a developer?",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Our new product, 'CodeCompanion', is a tool for developers to collaborate on code. Check it out!",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I'm thinking of building a tool to help developers learn new technologies. Any ideas?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "The new PostgreSQL 17 release includes a new feature for logical replication that makes it easier to manage large databases.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's a good way to find my first freelance client?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just a small win: got a pull request merged into an open-source project.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Looking for a UI/UX designer for a new mobile app project. Please share your portfolio.",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "The new Go 1.22 release brings major performance improvements for the garbage collector and new features for the language.",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What's the best way to learn a new programming language?",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "I just released a new open-source library for building beautiful UIs with Tailwind CSS and Alpine.js. Check it out on GitHub: [link]",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just pushed my first React app to GitHub! Feeling proud! 🎉",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Are you working on any side projects this weekend? #indiehacker",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Introducing my new open-source tool: FileUploader.js - a lightweight library for drag-and-drop uploads! #javascript",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Hiring a full-stack developer for our startup! DM for details. #hiring #devjobs",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "What’s the best CI/CD pipeline for small indie projects? #devops",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Angular 20.2 just dropped with improved hydration for SSR! Check it out! #angular",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Happy Monday, devs! What’s on your coding agenda today? #motivation",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Struggling with Redux state management. Any tips? #react",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Built a SaaS in 30 days using Next.js and Supabase. AMA! #indiehacker",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just hit 1K followers on my dev blog! Thanks for the support! 🙌",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Node.js 22 introduces native WebSocket support! Exciting times! #nodejs",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Anyone tried the new Vite 5.0? Thoughts? #javascript",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Idea: A browser extension to auto-generate API documentation from code comments. Thoughts? #sideproject",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Looking for a logo designer for my indie app. Budget $200. DM me! #design",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "When debugging, always log your inputs and outputs. It saves hours of guesswork. #protip",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "What’s harder as a solo founder: building or marketing? #indiehacker",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "React 19 beta is out with new hooks for form handling! #react",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Good morning, coders! Time to grind or chill? 😎",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "How do you validate your startup idea before building? #indiehacker",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Just open-sourced my VS Code extension for Tailwind CSS snippets! #webdev",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Need a backend dev for a fintech startup. Remote, $120K-$150K. #jobposting",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Great ideas are cheap. Execution is everything. #indiehacker",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "New .NET 9 preview includes faster JIT compilation! #dotnet",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What’s your favorite stack for rapid prototyping? #webdev",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Pro tip: Use environment variables for sensitive data in your apps. #security",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just launched my indie app on ProductHunt! Check it out! #indiehacker",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "TypeScript 5.6 adds better type inference for generics! #typescript",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "Anyone using GraphQL in production? Pros and cons? #api",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Sunday coding session or Netflix binge? #devlife",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "My side project: A CLI tool for generating boilerplate code in Go. Interested? #golang",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Hiring a React Native dev for a fitness app. Part-time, remote. #hiring",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Rust 1.82 stabilizes async iterators! #rustlang",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "How do you stay motivated as a solo dev? #indiehacker",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Always write tests for your critical paths. It’s not optional. #softwareengineering",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just got my first 100 users on my SaaS! 🎉 #indiehacker",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Next.js 15 introduces partial prerendering! #nextjs",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What’s the best tool for API testing? #webdev",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Idea: A platform for devs to share failed side projects and lessons learned. #indiehacker",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Need a UI/UX designer for my startup. $50/hr, remote. #hiring",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Vue 3.5 improves reactivity performance! #vuejs",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "How do you handle feature requests from users? #indiehacker",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Always document your API endpoints. Future you will thank you. #protip",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Happy coding, everyone! What’s your current project? #devlife",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "SvelteKit 2.0 is out with better routing! #svelte",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "What’s the toughest bug you’ve ever debugged? #devlife",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "My side project: A tool to visualize database schemas in real-time. #sideproject",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Looking for a co-founder with AI/ML experience. Equity-based. #startup",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Use version control religiously. It’s your safety net. #git",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "Just shipped my first npm package! #javascript",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Django 5.1 adds async ORM support! #python",
+    "score": 5,
+    "label": "high"
+  },
+  {
+    "content": "The only love for data analysts who keep saying Ill freelance later Stop lying to yourself You dont need another certification You dont need 5 more years of experience You dont need permission from anyone to start What you need is to take responsibility",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "1 year of posting 600 followers The algorithm is definitely hiding me because im too powerful",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "At 23 I was stuck in every area of life Relationships career and health Everything was falling apart But that breakdown became my breakthrough Because sometimes you need to fall apart to discover who you really are Your lowest point isnt your endpoint",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Im willing to help anyone who wants to get into freelancing start their career today Id be giving out tips ideas and ways to get started Also Ill be willing to answer your questions relating to it or data analytics just drop your questions in the comment section below",
+    "score": 4,
+    "label": "good"
+  },
+  {
+    "content": "i shall rename shitposting to GOODPOSTING whos in",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "80 percent of ad spend is wasted Not because ads dont work because the offer sucks",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Everyday its one day vs day one Start today",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "dont be shocked when life gets real good you deserve it all",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "45 days to build a 1000 Saas using AI This is day 12 Today I reached out to 5 followers and got 2 more interested users again I joined new communities hoping to have a better presence on the platform Tomorrow Ill reach out to 10 followers who could be interested",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Why do people think Merge Conflicts are hard Just open VSCode rebase and then select the changes you want Ive never understood the pain around it Maybe because it can take a long time",
+    "score": 3,
+    "label": "medium"
+  },
+  {
+    "content": "Many worst days will appear Be ready and move forward",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "What kind of book do you read",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Hey @X algorithm, I'm looking to #connect with the people who are interested in : 🎨Frontend 💼Backend 👩‍💻Gen AI ✨Full stack 🧑‍💻DevOps ✅DSA 💻Leetcode 🧠AI/ML 🧱Web3 📊Data Science 💸Freelancing 🐍Python 🔨Startup #buildinpublic #letsconnect",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Yo @TechHub! Looking to #network with folks into: 🚀Web Development 💻Cloud Computing 🧠Machine Learning 📱Mobile Dev #connect #techcommunity",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Hey @DevWorld, let's #connect! Interested in: 🐍Python 🔍Data Analysis ✨Full Stack 👨‍💻Cybersecurity #buildinpublic #devlife",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "@CodeConnect, who's up for collaborating on: 🎨UI/UX 💼Backend Dev 🧑‍💻DevOps 🧩Blockchain #letsconnect #coders",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Shoutout to @AIRevolution! Want to connect with: 🤖AI/ML 📊Data Science 💻Leetcode 🐳Docker #ai #networking",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Hi @TechiesUnite, seeking peers into: 🌐Frontend 🔧APIs 🧠Deep Learning 💸Freelancing #buildinpublic #techconnect",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "@OpenSourceVibe, let's #linkup! Passionate about: 🖥️System Design ✅DSA 📱App Development 🚀Startups #devcommunity #letsconnect",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Hey @CodeCrafters, anyone into: 🎨React ⚙️Node.js 🧑‍💻CI/CD 🧱Web3 #network #buildinpublic",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "@TechTrendz, looking to #collaborate with: 💻Full Stack 🧠AI 🚀Cloud Native 📈Analytics #techies #letsconnect",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Yo @DevSquad, let's connect over: 🐍Python 🧩Microservices 📊Big Data ✨Frontend #devlife #networking",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "@InnovationHub, seeking folks for: 🔨Startup Ideas 🤖Gen AI 💼Backend 🧑‍💻DevOps #buildinpublic #techcommunity",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "Done with LinkedIn, over TikTok. Let’s make friends on X! 🚀 Passionate about growth? Hit me up! #buildinpublic #letsconnect #CONNECT",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Left LinkedIn, skipped TikTok. Coding on X is where it’s at! 👩‍💻 Connect with me if you’re into progress! #letsconnect #growth #CONNECT",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "No more LinkedIn or TikTok for me. Join me on X to code and grow! 🌟 DM me to connect! #buildinpublic #CONNECT #network",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Ditched LinkedIn, ignored TikTok. X is my vibe for coding 👨‍💻 and networking. Let’s link up! #letsconnect #buildinpublic #CONNECT",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Forget LinkedIn, bye TikTok. Coding on X with passion! 💡 Connect if you’re all about growth! #CONNECT #letsconnect #growthmindset",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "@X, I’m done with LinkedIn and TikTok. Let’s code and connect! 🚀 Growth enthusiasts, DM me! #buildinpublic #letsconnect #CONNECT",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "LinkedIn? TikTok? Nah, I’m on X coding 👩‍💻 and making friends. Join me for growth! #CONNECT #buildinpublic #network",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Swapped LinkedIn and TikTok for X. Let’s code and grow together! 🌱 Connect with me! #letsconnect #CONNECT #growth",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "No LinkedIn, no TikTok. X is where I code 👨‍💻 and connect. Growth-driven? Let’s talk! #buildinpublic #letsconnect #CONNECT",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "@X is my new home, forget LinkedIn and TikTok! Coding and networking here. 💪 Connect if you’re growth-obsessed! #CONNECT #letsconnect #buildinpublic",
+    "score": 2,
+    "label": "low"
+  },
+  {
+    "content": "Ever wondered how to optimize your Angular application for blazing-fast performance? 🏎️ Start by implementing lazy loading for modules to reduce initial load times significantly. Combine this with Ahead-of-Time (AOT) compilation to precompile templates and minimize runtime overhead. Use RxJS observables to manage asynchronous data flows efficiently, avoiding memory leaks with proper subscription handling. For example, leverage the `async` pipe in templates to simplify data binding. Pro tip: Profile your app with Chrome DevTools to identify bottlenecks. This approach ensures a smooth user experience and scalability. Try it out and share your results! #Angular #WebDev #Performance #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "TensorFlow.js brings machine learning to the browser, and it’s a game-changer! 🤖 You can train models to classify user-generated content, like detecting spam or sentiment in posts, right in real time. Use `tf.Sequential` to build a neural network with layers like `tf.layers.dense` for simple classification tasks. Load datasets with `tf.data.csv` and preprocess them using `tf.tidy()` to prevent memory leaks. For example, tokenize text inputs and pad sequences for consistent input shapes. Check the TensorFlow.js docs for tutorials on browser-based ML. This is perfect for #JavaScript devs! #TensorFlow #AI #Tech",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Designing robust REST APIs requires understanding HTTP verbs deeply. 🔑 Idempotent verbs like GET, PUT, and DELETE ensure safe retries without unintended side effects. For instance, GET fetches data without altering the server state, while PUT updates resources predictably. Use status codes like 200 (OK) and 201 (Created) to communicate outcomes clearly. Implement input validation with libraries like Joi to prevent security issues. Pro tip: Add versioning (e.g., /api/v1/) to future-proof your API design. This approach prevents bugs and keeps clients happy. Share your API tips! #WebDev #API #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "@XDevs, have you explored large language models for code generation? 💻 Tools like GitHub Copilot use transformers to suggest code from natural language prompts, boosting productivity. For example, describe a function in plain English, and the LLM generates it in #JavaScript or #Python. To get better results, craft precise prompts with context. Pair this with unit tests to ensure correctness. Understanding transformer architectures helps refine prompt engineering. Check out Hugging Face’s resources for a deep dive into LLMs. Thoughts on AI in coding? #AI #Developers #Coding",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Debugging JavaScript can be a breeze with the right tools! 🛠️ Use `console.table()` to visualize complex objects or arrays in a tabular format for quick inspection. Measure performance with `performance.now()` to pinpoint slow functions. For async code, leverage `async/await` with try-catch blocks to handle errors gracefully. Pro tip: Set breakpoints in Chrome DevTools to step through code and inspect variables. Combine this with source maps for minified code. These techniques save hours and improve code quality. Share your debugging hacks! #JavaScript #WebDev #DevTips #Tech",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Building scalable APIs with #NodeJS? 📦 Implement rate limiting using `express-rate-limit` to protect against abuse and ensure fair usage. Add caching with Redis to serve frequent requests faster, reducing database load. For example, cache GET responses for static data. Use middleware to validate inputs with JSON Schema for security. Pro tip: Monitor API performance with tools like New Relic to detect bottlenecks. This setup ensures reliability and speed for high-traffic apps. Check out Express.js docs for a quick start! #WebDev #API #NodeJS #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "TensorFlow.js makes ML accessible in the browser! 🤖 Use `tf.loadLayersModel()` to import pre-trained models for tasks like image classification or text analysis. For example, load a sentiment analysis model to evaluate user posts in real time. Preprocess inputs with `tf.tensor2d` for consistent shapes. Manage memory with `tf.tidy()` to avoid leaks in long-running apps. Pro tip: Test models locally with Node.js before deploying to browsers. Check the TensorFlow.js GitHub for examples. This is a must for #JavaScript devs! #TensorFlow #AI #Tech",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "@Techies, streamline your Angular forms for better UX! ✍️ Reactive forms offer fine-grained control over validation and data binding. Use `FormBuilder` to create complex forms with less boilerplate. For example, add custom validators to enforce specific rules, like email formats. Combine with `debounceTime` in RxJS to handle input changes efficiently. Pro tip: Use `markAsTouched` to show errors only after user interaction. This approach enhances usability and maintainability. See Angular’s form guide for details! #Angular #WebDev #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Writing clean code is crucial for maintainable projects. 🧹 Follow SOLID principles, like Single Responsibility, to keep classes focused on one task. For example, separate data fetching from UI rendering in #Angular apps. Use dependency injection to make components testable. Lint your code with ESLint to enforce consistent style. Pro tip: Refactor regularly to reduce technical debt. These practices improve collaboration and scalability. Share your clean code tips! #Coding #WebDev #TypeScript #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "WebSockets enable real-time apps like chat or live dashboards. 🌐 Use Socket.IO with #NodeJS for an easy setup to handle bidirectional communication. For example, emit events for new messages and handle disconnects gracefully. Add authentication to secure connections. Pro tip: Use Redis for scalability in multi-server setups. Test WebSocket endpoints with tools like Postman. This approach ensures low-latency interactions. Check Socket.IO’s docs for a quick start! #WebDev #RealTime #Tech #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Automate testing in #JavaScript with Jest! 🧪 Write unit tests for functions and mock dependencies with `jest.mock()`. For example, mock API calls to test edge cases without hitting the server. Use `jest.spyOn` to track function calls. Add code coverage reports to identify untested code. Pro tip: Run tests in watch mode for rapid feedback during development. This ensures robust code. Check Jest’s docs for setup guides! #Testing #WebDev #JavaScript #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "TensorFlow.js can transform how you handle data! 🤖 Train a model to classify posts for spam or sentiment in real time. Use `tf.layers.embedding` for text processing, converting words to vectors. Pad sequences with `tf.tensor2d` for consistent inputs. For example, detect inappropriate content before saving to the database. Pro tip: Use transfer learning with pre-trained models to save time. Explore TensorFlow.js tutorials for practical examples! #TensorFlow #AI #JavaScript #Tech",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Secure your APIs with JSON Web Tokens (JWTs)! 🔒 Use JWTs for stateless authentication, storing user info in the payload. Implement refresh tokens to manage sessions securely. In #NodeJS, use `jsonwebtoken` to sign and verify tokens. For example, validate tokens in middleware before granting access. Pro tip: Store secrets in environment variables. This approach prevents unauthorized access. Check out JWT.io for a deep dive! #API #Security #WebDev #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "@XDevs, optimize your database queries for speed! 📈 In MongoDB, create indexes on frequently queried fields to boost performance. Avoid N+1 query issues by using proper joins or aggregations. For example, use `$lookup` for related data. Monitor slow queries with MongoDB’s profiler. Pro tip: Use an ORM like Mongoose for cleaner code. This ensures scalable apps. Share your DB tips! #Database #WebDev #MongoDB #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Containerize your apps with Docker! 🐳 Create a Dockerfile for your #Angular app to ensure consistent environments across development and production. Use multi-stage builds to reduce image size, copying only necessary artifacts. For example, build the app with `ng build` and serve with Nginx. Pro tip: Use `docker-compose` for multi-container setups. This simplifies deployment. Check Docker’s docs for examples! #DevOps #Docker #WebDev #Tech",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "TypeScript makes frontend development robust! 🚀 Define interfaces for type safety to catch errors at compile time. For example, use interfaces in #Angular to enforce component props. Enable strict mode in `tsconfig.json` for maximum benefits. Combine with ESLint for consistent code style. Pro tip: Use union types for flexible data structures. This improves maintainability. Share your TypeScript tips! #TypeScript #WebDev #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Serverless architectures simplify scaling! ☁️ Use AWS Lambda with #NodeJS to run code without managing servers. Pair with API Gateway to create RESTful endpoints. For example, handle HTTP requests with Lambda functions. Use the Serverless Framework for easy deployment. Pro tip: Monitor costs with AWS CloudWatch to avoid surprises. This is ideal for dynamic apps. Check AWS docs for setup! #Serverless #WebDev #Tech #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Profile your #NodeJS apps for performance! 🛠️ Use `clinic.js` to diagnose bottlenecks like slow loops or memory leaks. For example, run `clinic doctor` to generate flame graphs for CPU usage. Optimize by refactoring heavy computations. Pro tip: Use async functions to avoid blocking the event loop. This keeps your app fast. Check clinic.js docs for a quick start! #NodeJS #Performance #WebDev #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Automate content moderation with TensorFlow.js! 🤖 Build a model to detect inappropriate posts in real time, like GoConnect does. Use `tf.Sequential` with `tf.layers.dense` for a simple classifier. Preprocess text with `tf.tensor2d` for model input. For example, train on labeled posts to flag spam. Pro tip: Use early stopping to avoid overfitting. This enhances platform safety. Explore TensorFlow.js examples online! #TensorFlow #AI #Tech #Innovation",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "@Techies, master Git for better workflows! 🌿 Use feature branches to isolate changes and pull requests for code reviews. Add pre-commit hooks with Husky to enforce linting and tests. For example, run ESLint before commits to catch errors. Use `git rebase` for clean history. Pro tip: Document your branching strategy in the repo. This improves collaboration. Check Git’s docs for advanced tips! #Git #WebDev #DevTips #Coding",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Exploring the power of TypeScript generics can drastically improve your code flexibility. 💻 By defining functions and classes that work with any data type, you can avoid redundant code and enhance maintainability. For example, a generic function to merge arrays ensures type safety across your app. This approach also reduces bugs and improves readability. Check out the official TypeScript docs for advanced patterns and practical tips. 🚀 #TypeScript #JavaScript #WebDev #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Did you know TensorFlow.js can run directly in the browser? 🤖 You can build AI models without any backend infrastructure, enabling real-time predictions on client devices. This approach is perfect for interactive apps, like image recognition, sentiment analysis, or live content moderation. Combine it with Angular or React to seamlessly integrate AI features into your web projects. Learn how to optimize performance with WebGL acceleration. #TensorFlow #AI #WebDev #Angular #Innovation #Coding",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Understanding API rate limiting is crucial for reliable web services. 🔑 If your API is public or used by multiple clients, throttling requests prevents server overload and ensures consistent performance. You can implement rate limiting in Node.js using middleware like express-rate-limit. Combine it with JWT authentication to protect resources and maintain security. Monitoring limits in real time helps detect anomalies early. 🚀 #WebDev #API #NodeJS #DevOps #Security #Tech",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Automated testing is the backbone of reliable applications. 💻 Using frameworks like Jest or Cypress, you can write unit, integration, and end-to-end tests to catch regressions early. Testing async code correctly prevents race conditions and unpredictable behavior. Combine CI/CD pipelines with test automation to deploy safely with confidence. Pro tip: Visual regression testing in Angular apps ensures UI consistency after updates. #Testing #Angular #JavaScript #WebDev #DevTips #Innovation",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Serverless functions allow developers to scale applications efficiently. 🚀 Using Azure Functions or AWS Lambda, you can run backend logic without managing servers. Combine with Node.js for API endpoints that respond to user events or database triggers. Remember to handle cold starts by keeping functions optimized and lightweight. This approach reduces costs and accelerates deployment cycles. 🤖 #Serverless #NodeJS #WebDev #Cloud #DevOps #Tech",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Did you try applying machine learning to log analytics? 🤖 TensorFlow.js can detect anomalies in server logs, helping you find bugs before users report them. By preprocessing logs and creating embeddings, your model can highlight unusual patterns or errors. Integrate it into dashboards for real-time monitoring. Combine with alerts in Node.js or Angular to notify developers automatically. #TensorFlow #AI #NodeJS #WebDev #DevTips #Innovation",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Writing clean React components improves maintainability and reduces bugs. 💻 Follow best practices like splitting components logically, using hooks effectively, and avoiding side effects in render. TypeScript enhances safety by enforcing props and state types. Also, memoization and lazy loading optimize performance for larger applications. Include testing with Jest for predictable behavior. 🚀 #React #TypeScript #JavaScript #WebDev #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Understanding asynchronous behavior in JavaScript is key for modern web development. 💻 Promises and async/await simplify handling HTTP requests, database operations, and user interactions. Mismanaged async code can cause race conditions or UI glitches. Always handle errors gracefully and use tools like RxJS for complex reactive flows. Proper async patterns improve code readability and reduce bugs. 🔑 #JavaScript #WebDev #Async #RxJS #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Optimizing database queries improves app performance significantly. 💾 Use indexes wisely, avoid N+1 queries, and leverage aggregation pipelines for complex operations. In MongoDB, projection reduces the data returned, improving response time. Combining proper indexing with caching strategies like Redis drastically reduces load on the database. Pro tip: Monitor query performance regularly to detect bottlenecks early. 🚀 #Databases #MongoDB #NodeJS #WebDev #Performance #Tech",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Containerization with Docker ensures your apps run consistently across environments. 🐳 Encapsulate dependencies, environment variables, and scripts in containers for predictable builds. Combine Docker with Kubernetes to scale microservices seamlessly. CI/CD pipelines benefit from containerized builds for faster deployment cycles. Remember to keep images lean to reduce startup time and resource usage. 🔑 #Docker #Kubernetes #DevOps #WebDev #Cloud #Innovation",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Exploring GraphQL can simplify data fetching in complex apps. 💻 Unlike REST, GraphQL allows clients to request exactly what they need, reducing over-fetching and under-fetching. Use Apollo Client with Angular or React to handle caching and state efficiently. Remember to secure endpoints with authentication and validate queries to prevent abuse. 🚀 #GraphQL #WebDev #Angular #React #API #Coding",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Progressive Web Apps (PWAs) enhance user experience with offline support and fast loading times. 💻 Implement service workers to cache assets and handle network failures gracefully. Combine with Angular for scalable and maintainable frontend code. PWAs are perfect for mobile-first applications and can be installed on devices without app stores. 🤖 #WebDev #Angular #PWA #Performance #Tech #Innovation",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Understanding OAuth 2.0 is critical for secure authentication flows. 🔑 Use access tokens for resource requests and refresh tokens to maintain sessions. Always validate tokens server-side to prevent abuse. Integrate with Node.js backends and Angular frontends for full-stack security. Tools like Postman help test authorization flows before deployment. 🚀 #Security #WebDev #OAuth #NodeJS #Angular #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Implementing CI/CD pipelines accelerates development and reduces deployment risks. 💻 Automate testing, building, and deployment with GitHub Actions or Azure DevOps. Include linting, code analysis, and unit tests in the workflow. Automating releases ensures predictable outcomes and faster iterations. Pro tip: Notify your team via Slack or email on build results. 🚀 #CI #CD #DevOps #WebDev #Automation #Tech",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Applying design patterns in JavaScript improves scalability and maintainability. 💻 Singleton, Factory, and Observer patterns help organize code efficiently. Using these patterns reduces duplication and increases code clarity. Combine with TypeScript for stronger type safety. Study real-world examples in Angular projects for practical understanding. 🤖 #JavaScript #TypeScript #DesignPatterns #WebDev #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Web accessibility is essential for inclusive apps. 💻 Ensure semantic HTML, proper ARIA attributes, and keyboard navigation. Tools like Lighthouse or Axe help detect issues automatically. Combining accessibility best practices with Angular ensures apps are usable by all users. Accessible design also improves SEO and overall user experience. 🔑 #Accessibility #Angular #WebDev #DevTips #Tech #Innovation",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Monitoring app performance is critical for user retention. 🚀 Use tools like Chrome DevTools, Lighthouse, and application performance monitoring services. Track metrics like Time to Interactive, First Contentful Paint, and API response times. Optimize images, lazy load assets, and reduce JavaScript bundle size. Integrate real-time monitoring in Node.js backends for server-side insights. 💻 #Performance #WebDev #NodeJS #Angular #DevTips #Tech",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Server-side rendering improves SEO and initial load performance in Angular apps. 💻 Use Angular Universal to pre-render pages and deliver HTML to clients. This approach enhances crawlability by search engines and provides faster perceived loading. Combine SSR with caching strategies to minimize server load. 🚀 #Angular #WebDev #SSR #Performance #SEO #Coding",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Integrating WebSockets enables real-time communication in web applications. 💻 Perfect for chat apps, dashboards, or collaborative tools. Node.js with libraries like Socket.IO simplifies implementation. Always authenticate connections and manage reconnections gracefully. Real-time updates improve user engagement and overall UX. 🤖 #WebSockets #NodeJS #WebDev #RealTime #Tech #Innovation",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Caching strategies drastically improve app speed and reduce server load. 💻 Use Redis or in-memory caches for frequently accessed data. Implement cache invalidation properly to avoid stale content. Combine with Angular frontends for improved performance and faster user interactions. 🚀 #Caching #NodeJS #Angular #WebDev #Performance #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Python’s simplicity makes it perfect for rapid prototyping! 🐍 Use libraries like FastAPI to build RESTful APIs quickly with minimal code. For example, define endpoints with async functions for high performance. Combine with Pydantic for automatic data validation to catch errors early. Pro tip: Use `uvicorn` to run your API in production with auto-reload for development. Check the FastAPI docs for a quick start guide to streamline your backend projects. This approach saves time and boosts scalability! #Python #WebDev #API #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "C++ is a powerhouse for performance-critical applications! 💻 Use templates to write generic, reusable code, like custom data structures. For example, create a templated stack class to handle multiple data types efficiently. Leverage the STL for robust containers like `std::vector`. Pro tip: Use `const` correctness to prevent unintended modifications. Profile with tools like Valgrind to optimize memory usage. Check the C++ Standard Library docs for advanced techniques! #C++ #Coding #Tech #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "@XDevs, ever optimized C code for embedded systems? 🔌 Use `volatile` for variables accessed by hardware to avoid compiler optimizations breaking your logic. For example, in microcontroller programming, ensure register reads are not cached. Minimize stack usage with static allocations for constrained devices. Pro tip: Use inline assembly for critical sections needing precise control. Check the GCC docs for optimization flags like `-O2`. This ensures reliable firmware! #C #Embedded #DevTips #Tech",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "SCSS makes CSS maintainable with variables and nesting! 🎨 Define color schemes with `$primary-color` to ensure consistency across your app. Use mixins for reusable styles, like button hover effects. For example, create a mixin for responsive breakpoints to simplify media queries. Pro tip: Use `&` for parent selectors to keep code DRY. Compile with tools like `node-sass` for production-ready CSS. Check the Sass docs for advanced features! #SCSS #WebDev #Frontend #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Tailwind CSS speeds up frontend development with utility classes! 🚀 Style components directly in HTML with classes like `flex` or `bg-blue-500`. For example, build a responsive navbar without writing custom CSS. Use Tailwind’s JIT mode for faster compilation and smaller bundles. Pro tip: Customize the `tailwind.config.js` to add your brand’s colors and fonts. Check Tailwind’s docs for a quick setup guide. This approach boosts productivity! #Tailwind #WebDev #Frontend #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Python’s pandas library is a must for data analysis! 📊 Load CSV files with `pd.read_csv()` and clean data using `dropna()`. For example, group data by categories with `groupby()` to compute aggregates like means. Use `matplotlib` for visualizations like histograms. Pro tip: Optimize performance with `numpy` for large datasets. Check the pandas docs for advanced filtering techniques. This makes data wrangling a breeze! #Python #DataScience #Tech #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "C++ multithreading can boost app performance! 🧵 Use `std::thread` for parallel tasks, like processing large datasets. For example, split matrix computations across threads to reduce runtime. Ensure thread safety with `std::mutex` to avoid race conditions. Pro tip: Use `std::atomic` for lock-free operations when possible. Profile with tools like Intel VTune for optimization. Check the C++ Concurrency docs for details! #C++ #Multithreading #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Writing C for low-level systems? 🔑 Use pointers carefully to manage memory efficiently. For example, implement a linked list with `struct` to store dynamic data. Avoid buffer overflows with bounds checking. Pro tip: Use `gdb` for debugging memory issues in complex programs. Optimize with compiler flags like `-O3` for performance. Check the C Standard Library docs for robust functions like `memcpy`. This ensures reliable code! #C #Coding #Tech #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "@Techies, SCSS nesting simplifies complex stylesheets! 🎨 Organize your CSS with nested selectors to mirror HTML structure. For example, style a card component with child elements like `.card .title`. Use variables for reusable values like `$border-radius`. Pro tip: Avoid deep nesting to keep specificity low and maintain performance. Compile SCSS with Webpack for modern workflows. Check the Sass docs for best practices! #SCSS #WebDev #Frontend #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Tailwind CSS is perfect for rapid prototyping! 🚀 Build layouts with utility classes like `grid` or `flex-col`. For example, create a responsive dashboard with `md:grid-cols-3` for desktop views. Customize themes in `tailwind.config.js` for brand consistency. Pro tip: Use PurgeCSS to remove unused styles for smaller bundles. Check Tailwind’s docs for plugins like typography. This approach saves time and keeps code clean! #Tailwind #WebDev #Frontend #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Python’s asyncio is great for concurrent apps! 🐍 Use `async def` and `await` for non-blocking I/O operations, like fetching APIs. For example, run multiple HTTP requests concurrently with `aiohttp`. Handle errors with try-except blocks in async functions. Pro tip: Use `asyncio.gather()` to run tasks in parallel efficiently. Check the Python docs for asyncio patterns. This boosts performance for I/O-bound apps! #Python #WebDev #Async #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "C++ memory management is critical for performance! 💻 Use smart pointers like `std::unique_ptr` to avoid memory leaks. For example, manage dynamic objects without manual `delete` calls. Use `std::shared_ptr` for shared ownership scenarios. Pro tip: Profile heap usage with tools like Valgrind to catch leaks early. Understand RAII to ensure resources are released properly. Check the C++ Core Guidelines for best practices! #C++ #Coding #Tech #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "C programming for IoT devices? 🔌 Optimize code for low memory with `static` variables. For example, store sensor data in fixed-size arrays to avoid dynamic allocation. Use bitwise operations for efficient flag handling. Pro tip: Test on real hardware to catch timing issues. Use tools like PlatformIO for streamlined builds. Check the C Standard for portable code tips! #C #Embedded #IoT #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "SCSS mixins make reusable styles a breeze! 🎨 Create a mixin for button styles with parameters for color and size. For example, apply consistent hover effects across components. Use `@include` to apply mixins in your classes. Pro tip: Combine with variables for dynamic theming. Integrate with build tools like Vite for fast compilation. Check the Sass docs for advanced mixin patterns! #SCSS #WebDev #Frontend #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "@XDevs, Tailwind CSS simplifies responsive design! 🚀 Use classes like `sm:`, `md:`, or `lg:` for breakpoints without writing media queries. For example, style a card with `sm:flex` for mobile-first layouts. Extend Tailwind’s config for custom breakpoints or utilities. Pro tip: Use the `@apply` directive in SCSS for reusable custom styles. Check Tailwind’s docs for responsive design tips. This speeds up development! #Tailwind #WebDev #Frontend #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Python’s NumPy is a powerhouse for numerical computing! 📊 Use `np.array()` for efficient matrix operations, like linear algebra tasks. For example, compute dot products with `np.dot()` for ML algorithms. Optimize memory with `dtype` specifications. Pro tip: Vectorize operations instead of loops for speed. Check the NumPy docs for advanced array manipulation. This is essential for #DataScience! #Python #Tech #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "C++ STL algorithms boost productivity! 🧵 Use `std::sort` for efficient sorting of containers like `std::vector`. For example, sort a list of objects by a custom comparator. Combine with `std::find` for quick searches. Pro tip: Use lambda functions for concise predicates. Profile with gprof to ensure performance. Check the C++ STL docs for more algorithms! #C++ #Coding #Tech #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Writing C for performance-critical apps? 🔑 Use inline functions to reduce function call overhead. For example, inline small math operations in game loops. Avoid global variables to prevent unintended side effects. Pro tip: Use `const` for read-only data to enable compiler optimizations. Test with benchmarks to measure gains. Check the C Standard Library for utility functions! #C #Coding #Tech #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "@Techies, SCSS partials organize large projects! 📁 Use `_base.scss` for global styles like resets or typography. Import partials with `@use` for modular code. For example, separate component styles into `_card.scss`. Pro tip: Use source maps for easier debugging in browsers. Integrate with Webpack or Vite for efficient builds. Check the Sass docs for modular design tips! #SCSS #WebDev #Frontend #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Tailwind CSS with #Angular is a powerful combo! 🚀 Use utility classes to style components without leaving your HTML. For example, create a form with `flex flex-col gap-4` for clean layouts. Customize themes in `tailwind.config.js` for app-specific styles. Pro tip: Use Angular’s ViewEncapsulation.None for global Tailwind styles. Check Tailwind’s integration guide for Angular projects. This streamlines frontend development! #Tailwind #Angular #WebDev #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "How excited are you for the NFL season? GIFs only",
+    "score": 0,
+    "label": "very_low"
+  },
+  {
+    "content": "The Singleton pattern ensures a class has only one instance! 🧩 Use it for managing global resources, like a database connection pool. In JavaScript, implement it with a static instance variable or a module pattern. For example, create a `ConfigManager` class that restricts instantiation. Pro tip: Ensure thread safety in multithreaded environments like Node.js. Check the Gang of Four book for details on Singleton’s pitfalls and uses. This pattern simplifies resource management! #DesignPatterns #Coding #WebDev #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Factory Method pattern is perfect for creating objects without specifying their exact class! 🏭 Define an interface for creating objects, letting subclasses decide the type. In TypeScript, use abstract classes for creators and products. For example, build a `VehicleFactory` to create cars or bikes. Pro tip: Use it to decouple object creation from usage. Check the Design Patterns book for real-world examples. This boosts flexibility in your code! #DesignPatterns #TypeScript #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "@XDevs, ever used the Observer pattern for event-driven systems? 📡 It allows objects to subscribe to and receive updates from a subject. In JavaScript, implement it with an `EventEmitter` for real-time updates, like UI changes. For example, a `StockMarket` subject notifies `Investor` observers of price changes. Pro tip: Manage memory by unsubscribing unused observers. Check RxJS for a robust Observer implementation. This pattern is key for reactive apps! #DesignPatterns #WebDev #JavaScript #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "The Strategy pattern lets you swap algorithms at runtime! 🔄 Define a family of algorithms and make them interchangeable. In Python, use classes or functions as strategies for sorting data differently. For example, a `PaymentProcessor` can switch between PayPal or Stripe strategies. Pro tip: Use dependency injection to pass strategies dynamically. Check the Python design patterns guide for examples. This makes your code adaptable and clean! #DesignPatterns #Python #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Decorator pattern enhances object behavior dynamically! 🎨 Wrap objects to add functionality without modifying their code. In TypeScript, use decorators to add logging to methods, like `@log` for a class method. For example, decorate a `Coffee` class to add milk or sugar. Pro tip: Stack multiple decorators for layered behavior. Check the TypeScript handbook for decorator syntax. This pattern keeps your codebase flexible! #DesignPatterns #TypeScript #WebDev #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "The Adapter pattern bridges incompatible interfaces! 🔌 Convert one interface to another, like adapting a legacy API to a modern client. In C++, implement an adapter class to wrap old code with a new interface. For example, adapt a `LegacyPrinter` to a `ModernPrinter` interface. Pro tip: Use composition over inheritance for cleaner adapters. Check the Gang of Four book for Adapter use cases. This ensures compatibility in evolving systems! #DesignPatterns #C++ #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Command pattern encapsulates actions as objects! 📜 Use it to queue, log, or undo operations, like in a text editor. In JavaScript, create `Command` objects with `execute` and `undo` methods for actions like `SaveDocument`. For example, a drawing app can queue draw commands. Pro tip: Store commands in a history for undo/redo functionality. Check the JavaScript patterns book for examples. This pattern adds flexibility to workflows! #DesignPatterns #JavaScript #WebDev #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "@Techies, the Facade pattern simplifies complex subsystems! 🏛️ Provide a unified interface to hide underlying complexity, like wrapping a database API. In Python, create a `DatabaseFacade` to streamline queries and connections. For example, simplify MongoDB operations with a single `getData` method. Pro tip: Use Facade to improve code readability for clients. Check Python design patterns resources for practical uses. This pattern enhances usability! #DesignPatterns #Python #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "The Builder pattern constructs complex objects step-by-step! 🛠️ Use it for objects with many optional parameters, like a `HouseBuilder`. In C++, define a `Builder` class with methods like `addRoof()`. For example, build a custom `Car` with optional features like GPS. Pro tip: Chain methods for a fluent interface. Check the C++ design patterns guide for examples. This pattern makes object creation intuitive! #DesignPatterns #C++ #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Template Method pattern defines an algorithm’s skeleton! 📋 Create a base class with fixed steps and let subclasses customize them. In JavaScript, use a base `DataProcessor` class with a `process()` template method. For example, subclasses can customize data parsing steps. Pro tip: Use hooks to allow optional overrides. Check the JavaScript patterns book for Template Method use cases. This ensures consistent workflows! #DesignPatterns #JavaScript #WebDev #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "The Mediator pattern centralizes communication between objects! 🌉 Use it to reduce tight coupling, like in a chat system. In TypeScript, create a `ChatMediator` to manage message exchanges between users. For example, route messages without direct user-to-user calls. Pro tip: Implement event listeners for dynamic interactions. Check TypeScript design patterns resources for examples. This pattern simplifies complex interactions! #DesignPatterns #TypeScript #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Chain of Responsibility pattern delegates tasks along a chain! 🔗 Pass requests through handlers until one processes it, like middleware in Express.js. In Python, create a chain of `RequestHandler` classes for logging or authentication. For example, handle HTTP requests sequentially. Pro tip: Allow handlers to stop the chain early for efficiency. Check Python design patterns guides for examples. This pattern streamlines request handling! #DesignPatterns #Python #WebDev #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "@XDevs, the State pattern manages state-dependent behavior! 🎭 Use it to change an object’s behavior based on its state, like a media player. In C++, implement states like `PlayingState` or `PausedState` for a `Player`. For example, switch behaviors for play/pause actions. Pro tip: Use polymorphism to encapsulate state logic. Check the C++ patterns book for State pattern use cases. This makes state transitions clean! #DesignPatterns #C++ #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "The Composite pattern treats objects and groups uniformly! 🌳 Build tree-like structures, like a file system, with leaves and composites. In JavaScript, create a `Component` interface for files and folders. For example, call `render()` on both individual files and directories. Pro tip: Use recursion for tree traversals. Check the JavaScript patterns book for Composite examples. This pattern simplifies hierarchical systems! #DesignPatterns #JavaScript #WebDev #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Prototype pattern clones objects efficiently! 🧬 Use it to create new objects by copying existing ones, like duplicating UI components. In Python, implement `copy.deepcopy()` for complex objects. For example, clone a `FormTemplate` with predefined fields. Pro tip: Handle circular references carefully during cloning. Check the Python design patterns guide for Prototype use cases. This saves initialization time! #DesignPatterns #Python #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "The Bridge pattern decouples abstraction from implementation! 🌉 Use it to vary both independently, like rendering shapes in different graphics APIs. In TypeScript, define a `Shape` abstraction and `Renderer` implementation. For example, draw circles with OpenGL or WebGL renderers. Pro tip: Use composition to link abstractions to implementations. Check TypeScript patterns resources for examples. This enhances flexibility! #DesignPatterns #TypeScript #WebDev #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Visitor pattern separates algorithms from objects! 🚶 Use it to add operations without modifying classes, like exporting data in multiple formats. In C++, define a `Visitor` interface for operations like `exportToJSON`. For example, apply it to a tree of nodes. Pro tip: Use double dispatch to handle type-specific logic. Check the C++ design patterns guide for Visitor examples. This keeps classes clean! #DesignPatterns #C++ #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "@Techies, the Memento pattern captures and restores object state! 📸 Use it for undo functionality, like in a text editor. In JavaScript, store snapshots of a `Document` object’s state in a `Memento`. For example, save text content before edits. Pro tip: Keep mementos lightweight to avoid memory issues. Check the JavaScript patterns book for Memento use cases. This pattern enhances user experience! #DesignPatterns #JavaScript #WebDev #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "The Iterator pattern simplifies collection traversal! 🔍 Provide a way to access elements sequentially without exposing the collection’s structure. In Python, use `iter()` and `next()` for custom iterators. For example, iterate over a custom `Tree` class’s nodes. Pro tip: Combine with generators for memory-efficient iteration. Check the Python design patterns guide for examples. This pattern improves collection handling! #DesignPatterns #Python #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "Flyweight pattern optimizes memory for similar objects! 🌱 Share common data to reduce usage, like in a game with many identical sprites. In C++, use a `FlyweightFactory` to manage shared states. For example, store texture data once for multiple enemies. Pro tip: Separate intrinsic and extrinsic state for efficiency. Check the C++ patterns book for Flyweight use cases. This pattern scales graphics-heavy apps! #DesignPatterns #C++ #Coding #DevTips",
+    "score": 8,
+    "label": "high"
+  },
+  {
+    "content": "after weeks of being pushed by Google Ads to try their bidding for conversions, I tried it and... horrible. Higher costs everywhere, no conversions. They just take my money.",
+    "score": 7,
+    "label": "good"
+  }
+]
