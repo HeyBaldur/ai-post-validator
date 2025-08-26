@@ -1,59 +1,57 @@
-# TensorFlowTrainer
+# 🚀 GoConnect AI Post Validator
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.1.
+### 🧠 Powered by TensorFlow\.js
 
-## Development server
+An **AI-driven post validation system** that detects noise, spam, and low-value content to keep the GoConnect community **high-quality and meaningful**.
+This repository powers the **post validation system used by [GoConnect.dev](https://goconnect.dev)**. Its main purpose is to analyze and classify user-generated content, helping the platform maintain a feed focused on **valuable, insightful, and community-driven posts**.
 
-To start a local development server, run:
+The validator uses **real-world examples of posts collected from different social networks**, combined with feedback and ratings from real users, to understand which types of content truly contribute to meaningful discussions and which fall into categories like **noise, spam, or low-value engagement**.
 
-```bash
-ng serve
-```
+By applying machine learning techniques through **TensorFlow\.js**, this tool provides a consistent way to filter out irrelevant content while promoting posts that encourage learning, collaboration, and professional growth. In short, it acts as the **quality gatekeeper** of the GoConnect ecosystem.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## ✨ Features
 
-## Code scaffolding
+* 🔎 **Post Value Validator** – filters out spam, noise, and irrelevant posts.
+* 🧩 **TensorFlow\.js Model** – machine learning–based smart validation.
+* ⚡ **Seamless Integration** – works smoothly with Angular and Node.js.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 📦 Installation
 
 ```bash
-ng generate --help
+git clone https://github.com/HeyBaldur/ai-post-validator.git  
+cd TensorFlowTrainer  
+npm install  
 ```
 
-## Building
+---
 
-To build the project run:
+## ▶️ Running the Project
 
 ```bash
-ng build
+ng serve        # Angular frontend  
+npm start       # Node.js backend  
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+## 🧪 Testing
 
 ```bash
-ng test
+npm test
 ```
 
-## Running end-to-end tests
+---
 
-For end-to-end (e2e) testing, run:
+## 📚 Tech Stack
 
-```bash
-ng e2e
-```
+* ⚛️ Angular
+* 🟢 Node.js
+* 🔬 TensorFlow\.js
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+---
 
-## Additional Resources
+## 🌍 Contributing
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+We love contributions 🙌. Fork the repo, create a branch, and submit a PR.
