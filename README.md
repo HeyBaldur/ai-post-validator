@@ -9,6 +9,10 @@ The validator uses **real-world examples of posts collected from different socia
 
 By applying machine learning techniques through **TensorFlow\.js**, this tool provides a consistent way to filter out irrelevant content while promoting posts that encourage learning, collaboration, and professional growth. In short, it acts as the **quality gatekeeper** of the GoConnect ecosystem.
 
+<img width="517" height="592" alt="Screenshot 2025-08-26 120004" src="https://github.com/user-attachments/assets/393b1cf6-c3b7-4bf6-9113-7c84e2682dbb" />
+<img width="597" height="273" alt="Screenshot 2025-08-26 120101" src="https://github.com/user-attachments/assets/6bb1521a-cb3e-44f4-b274-60245c331feb" />
+
+
 ## ✨ Features
 
 * 🔎 **Post Value Validator** – filters out spam, noise, and irrelevant posts.
