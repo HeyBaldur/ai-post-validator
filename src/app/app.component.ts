@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { PostValidatorService } from './services/postvalidator.service';
-import { FormsModule } from '@angular/forms'; // <-- Add this import
+import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 
 @Component({
@@ -13,8 +13,8 @@ import { CommonModule } from '@angular/common';
   providers: [PostValidatorService],
 })
 export class AppComponent implements OnInit {
-  public postContent: string = ''; // Holds the textarea's content
-  public predictionResult: string = ''; // Displays the prediction result
+  public postContent: string = '';
+  public predictionResult: string = '';
   public isModelReady: boolean = false;
 
   constructor(private postValidatorService: PostValidatorService) {}
