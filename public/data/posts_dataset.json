@@ -2404,5 +2404,60 @@
     "content": "after weeks of being pushed by Google Ads to try their bidding for conversions, I tried it and... horrible. Higher costs everywhere, no conversions. They just take my money.",
     "score": 7,
     "label": "good"
+  },
+  {
+    "content": "I need to understand in depth what SSR is and exactly what it's used for. Can someone help me?",
+    "score": 7,
+    "label": "good"
+  },
+  {
+    "content": "Angular 17 Its support window is nearing its end. Maintaining projects on this version increases technical risk: outdated libraries, limited patches, and more future migration work.",
+    "score": 10,
+    "label": "high"
+  },
+  {
+    "content": "Angular 18 It remains stable, but its LTS is also rapidly shortening. At an enterprise level, staying here too long generates technical debt and blocks new ecosystem capabilities.",
+    "score": 10,
+    "label": "high"
+  },
+  {
+    "content": "The last 5 days have been crazy… Can’t wait to give Opus 4.5 a try tomorrow.",
+    "score": 1,
+    "label": "very_low"
+  },
+  {
+    "content": "When was the last time you called it 'Twitter'??",
+    "score": 0,
+    "label": "very_low"
+  },
+  {
+    "content": "drop your project. i’ll pick one to retweet",
+    "score": 0,
+    "label": "very_low"
+  },
+  {
+    "content": "what did you ship this weekend?",
+    "score": 0,
+    "label": "very_low"
+  },
+  {
+    "content": "show off the best domains you've ever bought",
+    "score": 0,
+    "label": "very_low"
+  },
+  {
+    "content": "My $1,000.00 marketing experiment is over and the results shocked me: I tested X Ads, Reddit Ads, and Google Ads — Google was the most expensive but gave me 21 real signups, Reddit meme ads crushed in CTR, and X Ads were cheap but weak on conversions.",
+    "score": 7,
+    "label": "good"
+  },
+  {
+    "content": "Marketing is the new bottleneck.",
+    "score": 0,
+    "label": "very_low"
+  },
+  {
+    "content": "Prompt engineers make $120k–$300k/year, yet most people use ChatGPT at only 1% of its potential — that’s why I built **“15000+ GPT-5 Prompts”**, the biggest prompt vault you’ll ever need.",
+    "score": 7,
+    "label": "good"
   }
 ]
